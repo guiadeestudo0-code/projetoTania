@@ -1,0 +1,130 @@
+/* ================================================================
+   formulario.css - estilo das telas de CADASTRAR e ALTERAR
+   (mesmo visual do view/usuarios/alterar.php)
+================================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 40px 20px;
+    color: #333;
+}
+
+h2 {
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 25px;
+}
+
+form {
+    background-color: white;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+.dica {
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.linha {
+    display: flex;
+    gap: 12px;
+}
+
+.linha > div {
+    flex: 1;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+a.btn-cancelar {
+    display: inline-block;
+    background-color: #64748b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-top: 20px;
+    margin-left: 5px;
+    font-size: 15px;
+}
+
+a.btn-cancelar:hover {
+    background-color: #475569;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+    form {
+        padding: 20px;
+    }
+    .linha {
+        flex-direction: column;
+        gap: 0;
+    }
+    button,
+    a.btn-cancelar {
+        width: 100%;
+        text-align: center;
+        margin-left: 0;
+    }
+}
